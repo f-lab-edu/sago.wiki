@@ -1,6 +1,6 @@
 # Sago Wikipage
 - Business Rule이나 기술 이슈 해결 과정을 기록하는 페이지입니다.
-- 그 외 프로젝트의 기술 명세서도 작성하였으니 참고하시기 바랍니다.
+- 그 외 프로젝트 기술 명세서도 작성하였으니 참고하시기 바랍니다.
 
 # Specification
 - Java11
@@ -13,4 +13,9 @@
 - 경매 거래 결제 서비스
 
 # Resolving issues
+### 데이터베이스
 - MySQL 데이터베이스 보안 설정
+
+### Spring Boot
+
+### 소스코드
