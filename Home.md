@@ -17,5 +17,6 @@
 - [장애 대응을 위한 Master-Slave 전략](https://github.com/f-lab-edu/sago/wiki/%EC%9E%A5%EC%95%A0-%EB%8C%80%EC%9D%91%EC%9D%84-%EC%9C%84%ED%95%9C-Master-Slave-%EC%A0%84%EB%9E%B5)
 
 ### Spring Boot
+- HTTP 인증(authentication)을 위한 JWT(Jason Web Token) 전략
 
 ### 소스코드
