@@ -5,6 +5,9 @@
 - Java11
 - Spring Boot v.2.5.6
 - MySQL v.8.0.27
+- Redis v.6.2.6
+- Jenkins LTS 2.303.3
+- 브랜치 전략: Git flow + Github flow
 
 # Business Rule
 - [회원전용 서비스](https://github.com/f-lab-edu/sago/wiki/%EC%A0%84%EC%9A%A9%ED%9A%8C%EC%9B%90-%EC%84%9C%EB%B9%84%EC%8A%A4)
@@ -20,3 +23,4 @@
 - [HTTP 인증(authentication)을 위한 JWT(Jason Web Token) 전략](https://github.com/f-lab-edu/sago/wiki/HTTP-%EC%9D%B8%EC%A6%9D(Authentication)-%EC%A0%84%EB%9E%B5)
 
 ### 소스코드
+- [Spring Security 연동한 JWT 토큰 생성](https://github.com/f-lab-edu/sago/wiki/Spring-Security-%EC%97%B0%EB%8F%99%ED%95%9C-JWT-%ED%86%A0%ED%81%B0-%EC%83%9D%EC%84%B1)
