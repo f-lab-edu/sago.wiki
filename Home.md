@@ -25,3 +25,5 @@
 - [Spring Security 연동한 JWT 토큰 생성](https://github.com/f-lab-edu/sago/wiki/Spring-Security-%EC%97%B0%EB%8F%99%ED%95%9C-JWT-%ED%86%A0%ED%81%B0-%EC%83%9D%EC%84%B1)
 
 ### 소스코드
+- Java 8 람다식, API 활용을 통한 클린 Java Code 지향
+- TDD로 인한 지속적인 코드 리팩토링 진행
