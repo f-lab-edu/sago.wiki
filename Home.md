@@ -18,7 +18,7 @@
 # Resolving issues
 ### 데이터베이스
 - [MySQL 데이터베이스 보안 설정](https://github.com/f-lab-edu/sago/wiki/MySQL-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B3%B4%EC%95%88-%EC%84%A4%EC%A0%95)
-- [장애 대응을 위한 Master-Slave 전략](https://github.com/f-lab-edu/sago/wiki/%EC%9E%A5%EC%95%A0-%EB%8C%80%EC%9D%91%EC%9D%84-%EC%9C%84%ED%95%9C-Master-Slave-%EC%A0%84%EB%9E%B5)
+- 장애 대응을 위한 Master-Slave 전략 👉 Click
 
 ### Spring Boot
 - HTTP 인증(authentication)을 위한 Spring Security + JWT(Jason Web Token) 전략 👉 Click
