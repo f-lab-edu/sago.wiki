@@ -22,10 +22,11 @@
 
 ### Spring Boot
 - HTTP 인증(authentication)을 위한 Spring Security + JWT(Jason Web Token) 전략 👉 Click
+- @Transactional 어노테이션 성능에 따른 Service 로직 리팩토링 👉 Click
 
 ### 소스코드
 - Java 8 람다식, API 활용을 통한 클린 Java Code 지향
-- TDD로 인한 지속적인 코드 리팩토링 진행
+- TDD로 인한 지속적인 코드 리팩토링 진행 👉 Click
 
 ### 기타
 - [Vault 활용한 프로젝트 admin 계정정보보호](https://github.com/f-lab-edu/sago/wiki/Vault-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-admin-%EA%B3%84%EC%A0%95%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8)
