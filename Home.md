@@ -21,8 +21,7 @@
 - [장애 대응을 위한 Master-Slave 전략](https://github.com/f-lab-edu/sago/wiki/%EC%9E%A5%EC%95%A0-%EB%8C%80%EC%9D%91%EC%9D%84-%EC%9C%84%ED%95%9C-Master-Slave-%EC%A0%84%EB%9E%B5)
 
 ### Spring Boot
-- [HTTP 인증(authentication)을 위한 JWT(Jason Web Token) 전략](https://github.com/f-lab-edu/sago/wiki/HTTP-%EC%9D%B8%EC%A6%9D(Authentication)-%EC%A0%84%EB%9E%B5)
-- [Spring Security 연동한 JWT 토큰 생성](https://github.com/f-lab-edu/sago/wiki/Spring-Security-%EC%97%B0%EB%8F%99%ED%95%9C-JWT-%ED%86%A0%ED%81%B0-%EC%83%9D%EC%84%B1)
+- [HTTP 인증(authentication)을 위한 Spring Security + JWT(Jason Web Token) 전략](https://github.com/f-lab-edu/sago/wiki/HTTP-%EC%9D%B8%EC%A6%9D(Authentication)-%EC%A0%84%EB%9E%B5)
 
 ### 소스코드
 - Java 8 람다식, API 활용을 통한 클린 Java Code 지향
