@@ -21,7 +21,7 @@
 - 장애 대응을 위한 Master-Slave 전략 👉 Click
 
 ### Spring Boot
-- HTTP 인증(authentication)을 위한 Spring Security + JWT(Jason Web Token) 전략 👉 Click
+- HTTP 인증(authentication)을 위한 Spring Security + JWT(Jason Web Token) 전략 👉 [Click](https://medium.com/@pranne1224/http-%EC%9D%B8%EC%A6%9D-authentication-%EC%9D%84-%EC%9C%84%ED%95%9C-spring-security-jwt-jason-web-token-%EC%A0%84%EB%9E%B5-5fb4a2ee2bbe)
 - @Transactional 어노테이션 성능에 따른 Service 로직 리팩토링 👉 Click
 
 ### 소스코드
