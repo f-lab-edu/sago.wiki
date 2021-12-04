@@ -11,7 +11,7 @@
 - 브랜치 전략: Git flow + Github flow
 
 # Business Rule
-- [회원전용 서비스](https://github.com/f-lab-edu/sago/wiki/%EC%A0%84%EC%9A%A9%ED%9A%8C%EC%9B%90-%EC%84%9C%EB%B9%84%EC%8A%A4)
+- 회원전용 서비스
 - 실시간 채팅 및 경매 서비스
 - 경매 거래 결제 서비스
 
