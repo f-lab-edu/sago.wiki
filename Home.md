@@ -28,4 +28,4 @@
 - TDD로 인한 지속적인 코드 리팩토링 진행
 
 ### 기타
-- [Valut 활용한 프로젝트 admin 계정정보보호](https://github.com/f-lab-edu/sago/wiki/Valut-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-admin-%EA%B3%84%EC%A0%95%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8)
+- [Vault 활용한 프로젝트 admin 계정정보보호](https://github.com/f-lab-edu/sago/wiki/Vault-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-admin-%EA%B3%84%EC%A0%95%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8)
