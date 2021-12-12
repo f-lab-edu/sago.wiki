@@ -8,6 +8,8 @@
 - MySQL v.8.0.27
 - Redis v.6.2.6
 - Jenkins LTS 2.303.3
+- jUnit5
+- Mockito Framework
 - 브랜치 전략: Git flow + Github flow
 
 # Business Rule
