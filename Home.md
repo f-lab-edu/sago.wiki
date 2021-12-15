@@ -14,7 +14,7 @@
 
 # Business Rule
 - [회원전용 서비스](https://github.com/f-lab-edu/sago/wiki/%08%ED%9A%8C%EC%9B%90%EC%A0%84%EC%9A%A9-%EC%84%9C%EB%B9%84%EC%8A%A4)
-- 실시간 채팅 및 경매 서비스
+- [실시간 채팅 및 경매 서비스](https://github.com/f-lab-edu/sago/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85-%EB%B0%8F-%EA%B2%BD%EB%A7%A4-%EC%84%9C%EB%B9%84%EC%8A%A4)
 - 경매 거래 결제 서비스
 
 # Technical Issues
