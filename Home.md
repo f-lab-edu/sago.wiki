@@ -6,7 +6,6 @@
 - Spring Boot v.2.5.6
 - Gradle v.7.2
 - MySQL v.8.0.27
-- Redis v.6.2.6
 - Jenkins LTS 2.303.3
 - jUnit5
 - Mockito Framework
