@@ -9,6 +9,7 @@
 - Jenkins LTS 2.303.3
 - jUnit5
 - Mockito Framework
+- Redis pub/sub
 - 브랜치 전략: Git flow + Github flow
 
 # Commit Convention
