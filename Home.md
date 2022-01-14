@@ -35,6 +35,7 @@
 ### Spring Boot
 - HTTP 인증(authentication)을 위한 Spring Security + JWT(Jason Web Token) 전략 👉 [Click](https://medium.com/@pranne1224/http-%EC%9D%B8%EC%A6%9D-authentication-%EC%9D%84-%EC%9C%84%ED%95%9C-spring-security-jwt-jason-web-token-%EC%A0%84%EB%9E%B5-5fb4a2ee2bbe)
 - @Transactional 어노테이션 성능에 따른 Service 로직 리팩토링
+- 클러스터링을 고려한 배치 시스템 구현(with Quartz) 👉 Click
 
 ### 소스코드
 - Java 8 람다식, API 활용을 통한 클린 Java Code 지향
