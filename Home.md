@@ -47,3 +47,4 @@
 - TLS 네트워크 구축을 위한 SSL 인증서 등록 👉 Click
 - 회원정보 Format Validation을 위한 정규식 적용
 - 프로젝트 확장을 고려한 Template Engine 적용
+- Jenkins + Docker 자동 배포 적용 👉 Click
