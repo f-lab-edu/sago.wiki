@@ -47,4 +47,4 @@
 - TLS 네트워크 구축을 위한 SSL 인증서 등록 👉 Click
 - 회원정보 Format Validation을 위한 정규식 적용
 - 프로젝트 확장을 고려한 Template Engine 적용
-- Jenkins + Docker 자동 배포 적용 👉 Click
+- Jenkins + Docker 자동 배포 적용 👉 [Click](https://medium.com/@pranne1224/%EA%B2%BD%ED%97%98-jenkins-docker-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC-%EC%9D%B4%EC%95%BC%EA%B8%B0-8bbbca659968?p=8bbbca659968)
