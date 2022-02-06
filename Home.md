@@ -44,7 +44,7 @@
 ### 기타
 - [Vault 활용한 프로젝트 admin 계정정보보호](https://github.com/f-lab-edu/sago/wiki/Vault-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-admin-%EA%B3%84%EC%A0%95%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8)
 - 프로젝트 CI 환경 구축 👉 [Click](https://medium.com/@pranne1224/%EA%B2%BD%ED%97%98-naver-cloud-platform-jenkins-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0-36d18c75f258)
-- Naver Cloud Platform MySQL 5.7 CharacterSet & Collation 설정
+- [Naver Cloud Platform MySQL 5.7 CharacterSet & Collation 설정](https://github.com/f-lab-edu/sago/wiki/Naver-Cloud-Platform-MySQL-5.7-CharacterSet-&-Collation-%EC%84%A4%EC%A0%95)
 - TLS 네트워크 구축을 위한 SSL 인증서 등록 👉 Click
 - 회원정보 Format Validation을 위한 정규식 적용
 - 프로젝트 확장을 고려한 Template Engine 적용
